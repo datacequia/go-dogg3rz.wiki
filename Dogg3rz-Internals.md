@@ -1,5 +1,7 @@
 This page describes internals of Dogg3rz.
 # Primitives
+Dogg3rz primitives are the building blocks of a Dogg3rz repository
+
 ## Objects
 A Dogg3rz object is the common structural representation of all other dogg3rz object primitives as they are written to or read from IPFS as an IPLD object. 
 
