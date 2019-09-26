@@ -27,8 +27,8 @@ A Dogg3rz object is the common structural representation of all other dogg3rz ob
   * **repository.name** - the name of the repository
   * **commit.time** - the ISO-8601 formatted date/time/timezone when this commit occurred
 * **data**(object)
-  * **objects(list)** - contains a list of IPFS multi-hashes which point to objects in this commit 
-  * **parents(list)** - _See Objects -> Attributes -> Parents_
+  * **objects**(list) - contains a list of IPFS multi-hashes which point to objects in this commit 
+  * **parents**(list) - _See Objects -> Attributes -> Parents_
 
 ### URL Format 
 dgrz://_commit IPFS multi-hash_/
