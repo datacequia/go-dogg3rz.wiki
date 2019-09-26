@@ -31,7 +31,7 @@ A Dogg3rz object is the common structural representation of all other dogg3rz ob
   * ** parents(list)** - _See Objects -> Attributes -> Parents_
 
 ### URL Format 
-dgrz://<commit IPFS multi-hash>/
+dgrz://_commit IPFS multi-hash_/
 
 ## Schemas
 * **type**(string) - always assigned value **dogg3rz.schema**
@@ -42,7 +42,7 @@ dgrz://<commit IPFS multi-hash>/
 * **parents** (list) - _See Objects -> Attributes -> Parents_
 
 ### URL Format 
-dgrz://<commit IPFS multi-hash>/schemas/<schema name>
+dgrz://_commit IPFS multi-hash_/schemas/_schema name_
 
 
 ## Schema Instance
@@ -54,7 +54,7 @@ dgrz://<commit IPFS multi-hash>/schemas/<schema name>
 * **parents** (list) - _See Objects -> Attributes -> Parents_
 
 ### URL Format 
-dgrz://<commit IPFS multi-hash>/schema-instances/<schema name>/<schema-instance name>
+dgrz://_commit IPFS multi-hash_/schema-instances/_schema name_/_schema-instance name_
 
 
 ## Relationships ([Triples](https://en.wikipedia.org/wiki/Semantic_triple))
@@ -66,6 +66,6 @@ dgrz://<commit IPFS multi-hash>/schema-instances/<schema name>/<schema-instance 
 * **parents** (list) - _See Objects -> Attributes -> Parents_
 
 ### URL Format 
-dgrz://<commit IPFS multi-hash>/relationships/<subject multi-hash>/<predicate>/<object multi-hash>
+dgrz://_commit IPFS multi-hash_/relationships/_subject multi-hash_/<predicate>/_object multi-hash_
 
 
