@@ -30,7 +30,7 @@ A Dogg3rz object is the common structural representation of all other dogg3rz ob
 ## Schema Instance
 * **type**(string) - always assigned value **dogg3rz.schema-instance**
 * **metadata**(object)
-  * **name** - name of schema instance
+  * **name** - unique name of schema instance for this schema type
   * **schema** - IPFS multi-hash that points to the Schema object that this instance conforms to
 * **data** (object) - the instance of the schema 
 * **parents** (list) - _See Objects -> Attributes -> Parents_
