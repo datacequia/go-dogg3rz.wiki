@@ -15,7 +15,7 @@ Dogg3rz primitives are the building blocks of a Dogg3rz repository
 A Dogg3rz object is the common structural representation of all other dogg3rz object primitives as they are written to or read from IPFS as an IPLD object. 
 
 ### Attributes
-* **type**(string) - uniquely represents the primitive object type among all primitive object types used by Dogg3rz. Must start with the qualifier prefix **doggerz.**
+* **type**(string) - uniquely represents the primitive object type among all primitive object types used by Dogg3rz. Must start with the qualifier prefix **dogg3rz.**
 * **metadata** (object) - contains object and/or user defined attributes where attribute values are limited to strings (In the future may support lists of strings)
 * **data** (object) - contains object specific attributes which may be assigned other objects, lists, or simple types (string, number)
 * **parents** (list) - contains list of IPFS multi-hashes which point to previous Dogg3rz (IPLD) object revisions from which this object was derived. A Dogg3rz object typically has one parent but may have multiple parents in cases where a merge occurs between two or more branches and/or repositories.
