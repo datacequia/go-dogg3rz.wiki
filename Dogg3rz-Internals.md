@@ -74,7 +74,7 @@ A Dogg3rz node uses the local filesystem to keep track of the current state of a
 
 ## _USER_HOME_DIR_/.dogg3rz/ ( _DOGG3RZ_ROOT_ )
 
-The 'dot' directory which is the root directory for persisting state in dogg3rz.
+The 'dot' directory which is the root directory for persisting state in dogg3rz where _USER_HOME_DIR_ represents the operating system user's home directory where the dogg3rz application process is running. 
 
 ## _DOGG3RZ_ROOT_/config 
 
