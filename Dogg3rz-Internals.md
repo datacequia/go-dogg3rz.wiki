@@ -68,4 +68,58 @@ dgrz://_commit IPFS multi-hash_/schema-instances/_schema name_/_schema-instance 
 ### URL Format 
 dgrz://_commit IPFS multi-hash_/relationships/_subject multi-hash_/<predicate>/_object multi-hash_
 
+# Directory Layout
+
+A Dogg3rz node uses the local filesystem to keep track of the current state of all it repositories. 
+
+## <USER HOME DIR>/.dogg3rz/
+
+The 'dot' directory which is the root directory for all dogg3rz local configuration files.
+
+## <USR HOME DIR>/.dogg3rz/config 
+
+The JSON configuration file.
+
+## <USER HOME DIR>/.dogg3rz/data/
+
+Base directory for storing all data files that persist application state
+
+## <USER HOME DIR>/.dogg3rz/data/repositories/
+
+Base directory for persisting all repository state
+
+## <USER HOME DIR>/.dogg3rz/data/repositories/<REPO NAME>/
+
+Repository directory where <REPO NAME> is the the name of the repository.
+
+## <USER HOME DIR>/.dogg3rz/data/repositories/<REPO NAME>/branches
+
+Base directory for persisting the state of repository branches.
+
+## <USER HOME DIR>/.dogg3rz/data/repositories/<REPO NAME>/branches/<BRANCH NAME>/
+
+Base directory for persisting state of a repository branch where  <BRANCH NAME> is the name of the branch.
+
+Note, all repositories upon creation will have a default branch called *master*.
+
+## <USER HOME DIR>/.dogg3rz/data/repositories/<REPO NAME>/branches/<BRANCH NAME>/HEAD
+
+File whose contents store the latest commit represents by an IPFS multi-hash for this repository branch.
+
+## <USER HOME DIR>/.dogg3rz/data/repositories/<REPO NAME>/branches/<BRANCH NAME>/pull-requests/
+
+Base directory for persisting state of all pull requests 
+
+## <USER HOME DIR>/.dogg3rz/data/repositories/<REPO NAME>/branches/<BRANCH NAME>/pull-requests/<IPFS MULTI-HASH>/
+
+Base directory for a pull request from a remote repository/branch where <IPFS MULTI-HASH> directory name references the commit object from the remote repository that is being requested to be merged into <REPO NAME>/<BRANCH NAME>.
+
+
+
+
+
+
+
+
+
 
