@@ -72,45 +72,45 @@ dgrz://_commit IPFS multi-hash_/relationships/_subject multi-hash_/<predicate>/_
 
 A Dogg3rz node uses the local filesystem to keep track of the current state of all it repositories. 
 
-## _USER_HOME_DIR_/.dogg3rz/
+## _USER_HOME_DIR_/.dogg3rz/ ( _DOGG3RZ_ROOT_ )
 
-The 'dot' directory which is the root directory for all dogg3rz local configuration files.
+The 'dot' directory which is the root directory for persisting state in dogg3rz.
 
-## _USER_HOME_DIR_/.dogg3rz/config 
+## _DOGG3RZ_ROOT_/config 
 
 The JSON configuration file.
 
-## _USER_HOME_DIR_/.dogg3rz/data/
+## _DOGG3RZ_ROOT_/data/
 
 Base directory for storing all data files that persist application state
 
-## _USER_HOME_DIR_/.dogg3rz/data/repositories/
+## _DOGG3RZ_ROOT_/data/repositories/
 
 Base directory for persisting all repository state
 
-## _USER_HOME_DIR_/.dogg3rz/data/repositories/_REPO_NAME_/
+## _DOGG3RZ_ROOT_/data/repositories/_REPO_NAME_/
 
 Repository directory where <REPO NAME> is the the name of the repository.
 
-## _USER_HOME_DIR_/.dogg3rz/data/repositories/_REPO=_NAME_/branches
+## _DOGG3RZ_ROOT_/data/repositories/_REPO_NAME_/branches
 
 Base directory for persisting the state of repository branches.
 
-## _USER_HOME_DIR_/.dogg3rz/data/repositories/_REPO_NAME_/branches/_BRANCH_NAME_/
+## _DOGG3RZ_ROOT_/data/repositories/_REPO_NAME_/branches/_BRANCH_NAME_/
 
 Base directory for persisting state of a repository branch where  _BRANCH_NAME_ is the name of the branch.
 
 Note, all repositories upon creation will have a default branch called *master*.
 
-## _USER_HOME_DIR_/.dogg3rz/data/repositories/<REPO NAME>/branches/_BRANCH_NAME_/HEAD
+## _DOGG3RZ_ROOT_/data/repositories/_REPO_NAME_/branches/_BRANCH_NAME_/HEAD
 
 File whose contents store the latest commit represents by an IPFS multi-hash for this repository branch.
 
-## _USER_HOME_DIR_/.dogg3rz/data/repositories/_REPO_NAME_/branches/_BRANCH_NAME_/pull-requests/
+## _DOGG3RZ_ROOT_/data/repositories/_REPO_NAME_/branches/_BRANCH_NAME_/pull-requests/
 
 Base directory for persisting state of all pull requests 
 
-## _USER_HOME_DIR_/.dogg3rz/data/repositories/_REPO_NAME_/branches/_BRANCH_NAME_/pull-requests/_IPFS_MULTIHASH_/
+## _DOGG3RZ_ROOT_/data/repositories/_REPO_NAME_/branches/_BRANCH_NAME_/pull-requests/_IPFS_MULTIHASH_/
 
 Base directory for a pull request from a remote repository/branch where _IPFS_MULTIHASH_ directory name references the commit object from the remote repository that is being requested to be merged into _REPO_NAME_/_BRANCH_NAME_.
 
