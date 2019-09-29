@@ -72,7 +72,7 @@ dgrz://_commit IPFS multi-hash_/relationships/_subject multi-hash_/<predicate>/_
 
 A Dogg3rz node uses the local filesystem to keep track of the current state of all it repositories. 
 
-## <USER HOME DIR>/.dogg3rz/
+## _USER HOME DIR_/.dogg3rz/
 
 The 'dot' directory which is the root directory for all dogg3rz local configuration files.
 
