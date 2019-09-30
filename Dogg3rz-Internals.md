@@ -31,7 +31,7 @@ A Dogg3rz object is the common structural representation of all other dogg3rz ob
   * **parents**(list) - _See Objects -> Attributes -> Parents_
 
 ### URL Format 
-dgrz://_commit IPFS multi-hash_/
+dgrz://_commit-ipfs-multihash_/
 
 ## Schemas
 * **type**(string) - always assigned value **dogg3rz.schema**
@@ -42,7 +42,7 @@ dgrz://_commit IPFS multi-hash_/
 * **parents** (list) - _See Objects -> Attributes -> Parents_
 
 ### URL Format 
-dgrz://_commit IPFS multi-hash_/schemas/_schema name_
+dgrz://_commit-ipfs-multihash_/schemas/_schema name_
 
 
 ## Schema Instance
@@ -54,7 +54,7 @@ dgrz://_commit IPFS multi-hash_/schemas/_schema name_
 * **parents** (list) - _See Objects -> Attributes -> Parents_
 
 ### URL Format 
-dgrz://_commit IPFS multi-hash_/schema-instances/_schema name_/_schema-instance name_
+dgrz://_commit-ipfs-multihash_/schema-instances/_schema name_/_schema-instance name_
 
 
 ## Relationships ([Triples](https://en.wikipedia.org/wiki/Semantic_triple))
@@ -66,9 +66,9 @@ dgrz://_commit IPFS multi-hash_/schema-instances/_schema name_/_schema-instance 
 * **parents** (list) - _See Objects -> Attributes -> Parents_
 
 ### URL Format 
-dgrz://_commit IPFS multi-hash_/relationships/_subject multi-hash_/<predicate>/_object multi-hash_
+dgrz://_commit-ipfs-multihash_/relationships/_subject-multihash_/<predicate>/_object-multihash_
 
-# Service
+## Services
 
 represents a collection of (related) http endpoints (think micro-service) that consume and produce objects defined by schemas defined in the same repository
 
@@ -78,11 +78,13 @@ represents a collection of (related) http endpoints (think micro-service) that c
 * **data** (object) -  TBD. A swagger doc ? 
 * **parents** (list) - _See Objects -> Attributes -> Parents_
 
+### URL Format 
+dgrz://_commit-ipfs-multihash_/services/_service-name_/
 
 
 # Directory Layout
 
-A Dogg3rz node uses the local filesystem to keep track of the current state of all it repositories. 
+A Dogg3rz node uses the local filesystem to persist the state of all it repositories. 
 
 ## _USER_HOME_DIR_/.dogg3rz/ ( _DOGG3RZ_ROOT_ )
 
