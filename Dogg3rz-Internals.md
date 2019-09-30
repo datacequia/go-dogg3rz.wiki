@@ -62,11 +62,23 @@ dgrz://_commit IPFS multi-hash_/schema-instances/_schema name_/_schema-instance 
 * **metadata**(object)
   * **subject** (string) - An IPFS multi-hash that points to the subject of the relationship 
   * **predicate** (string) - An string that describes the relationship between subject/object (i.e Joey(subject)->has a(predicate)->dog(object)
-  * **object** (string) - An IPFS multi0hash that points the object of the relationship
+  * **object** (string) - An IPFS multi-hash that points the object of the relationship
 * **parents** (list) - _See Objects -> Attributes -> Parents_
 
 ### URL Format 
 dgrz://_commit IPFS multi-hash_/relationships/_subject multi-hash_/<predicate>/_object multi-hash_
+
+# Service
+
+represents a collection of (related) http endpoints (think micro-service) that consume and produce objects defined by schemas defined in the same repository
+
+* **type**(string) - always assigned value **dogg3rz.service**
+* **metadata**(object)
+  * **name** - unique name of service 
+* **data** (object) -  TBD. A swagger doc ? 
+* **parents** (list) - _See Objects -> Attributes -> Parents_
+
+
 
 # Directory Layout
 
