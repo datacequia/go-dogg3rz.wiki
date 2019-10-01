@@ -61,12 +61,12 @@ dgrz://_commit-ipfs-multihash_/schema-instances/_schema name_/_schema-instance n
 * **kind**(string) - always assigned value **dogg3rz.relationship**
 * **metadata**(object)
   * **subject** (string) - An IPFS multi-hash that points to the subject of the relationship 
-  * **predicate** (string) - An string that describes the relationship between subject/object (i.e Joey(subject)->has a(predicate)->dog(object)
+  * **predicate** (string) - A string that describes the relationship between subject/object (i.e Joey(subject)->has a(predicate)->dog(object) where in this example predicate is 'has a'
   * **object** (string) - An IPFS multi-hash that points the object of the relationship
 * **parents** (list) - [_See Objects_ -> _Attributes_ -> ](#attributes) _parents_
 
 ### URL Format 
-dgrz://_commit-ipfs-multihash_/relationships/_subject-multihash_/<predicate>/_object-multihash_
+dgrz://_commit-ipfs-multihash_/relationships/_subject-multihash_/_predicate_/_object-multihash_
 
 ## Services
 
