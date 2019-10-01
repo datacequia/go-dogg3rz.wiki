@@ -28,7 +28,7 @@ A Dogg3rz object is the common structural representation of all other dogg3rz ob
   * **commit.time** - the ISO-8601 formatted date/time/timezone when this commit occurred
 * **data**(object)
   * **objects**(list) - contains a list of IPFS multi-hashes which point to objects in this commit 
-  * **parents**(list) - _See Objects -> Attributes -> Parents_
+  * **parents**(list) - 
 
 ### URL Format 
 dgrz://_commit-ipfs-multihash_/
@@ -39,7 +39,7 @@ dgrz://_commit-ipfs-multihash_/
   * **name** - name of the schema
 * **data** (object)
   * **json.schema** (string) - the JSON schema that validates instances of this schema
-* **parents** (list) - _See Objects -> Attributes -> Parents_
+* **parents** (list) - [_See Objects -> Attributes -> Parents_](#Objects##Attributes)
 
 ### URL Format 
 dgrz://_commit-ipfs-multihash_/schemas/_schema name_
