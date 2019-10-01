@@ -12,7 +12,7 @@ The [components](https://en.wikipedia.org/wiki/URL#Syntax) are as follows...
 Dogg3rz primitives are the building blocks of a Dogg3rz repository
 
 ## Objects
-A Dogg3rz object is the common structural representation of all other dogg3rz object primitives as they are written to or read from IPFS as an IPLD object. 
+A Dogg3rz object is the canonical structural representation of all other dogg3rz object primitives as they are serialized/deserialized to/from IPFS as an IPLD object. 
 
 ### Attributes
 * **kind**(string) - uniquely represents the primitive object type among all primitive object types used by Dogg3rz. Must start with the qualifier prefix **dogg3rz.**
