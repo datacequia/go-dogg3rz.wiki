@@ -39,7 +39,7 @@ dgrz://_commit-ipfs-multihash_/
   * **name** - name of the schema
 * **data** (object)
   * **json.schema** (string) - the JSON schema that validates instances of this schema
-* **parents** (list) - [_See Objects_ -> _Attributes_ -> ](#attributes) _Parents_
+* **parents** (list) - [_See Objects_ -> _Attributes_ -> ](#attributes) _parents_
 
 ### URL Format 
 dgrz://_commit-ipfs-multihash_/schemas/_schema name_
@@ -51,7 +51,7 @@ dgrz://_commit-ipfs-multihash_/schemas/_schema name_
   * **name** - unique name of schema instance for this schema type
   * **schema** - IPFS multi-hash that points to the Schema object that this instance conforms to
 * **data** (object) - the instance of the schema 
-* **parents** (list) - _See Objects -> Attributes -> Parents_
+* **parents** (list) - [_See Objects_ -> _Attributes_ -> ](#attributes) _parents_
 
 ### URL Format 
 dgrz://_commit-ipfs-multihash_/schema-instances/_schema name_/_schema-instance name_
@@ -63,7 +63,7 @@ dgrz://_commit-ipfs-multihash_/schema-instances/_schema name_/_schema-instance n
   * **subject** (string) - An IPFS multi-hash that points to the subject of the relationship 
   * **predicate** (string) - An string that describes the relationship between subject/object (i.e Joey(subject)->has a(predicate)->dog(object)
   * **object** (string) - An IPFS multi-hash that points the object of the relationship
-* **parents** (list) - _See Objects -> Attributes -> Parents_
+* **parents** (list) - [_See Objects_ -> _Attributes_ -> ](#attributes) _parents_
 
 ### URL Format 
 dgrz://_commit-ipfs-multihash_/relationships/_subject-multihash_/<predicate>/_object-multihash_
@@ -76,7 +76,7 @@ represents a collection of (related) http endpoints (think micro-service) that c
 * **metadata**(object)
   * **name** - unique name of service 
 * **data** (object) -  TBD. A swagger doc ? 
-* **parents** (list) - _See Objects -> Attributes -> Parents_
+* **parents** (list) - [_See Objects_ -> _Attributes_ -> ](#attributes) _parents_
 
 ### URL Format 
 dgrz://_commit-ipfs-multihash_/services/_service-name_/
