@@ -39,7 +39,7 @@ dgrz://_commit-ipfs-multihash_/
   * **name** - name of the schema
 * **data** (object)
   * **json.schema** (string) - the JSON schema that validates instances of this schema
-* **parents** (list) - [_See Objects_ -> _Attributes_ -> ](#attributes) _Parents_(#Objects##Attributes)
+* **parents** (list) - [_See Objects_ -> _Attributes_ -> ](#attributes) _Parents_
 
 ### URL Format 
 dgrz://_commit-ipfs-multihash_/schemas/_schema name_
