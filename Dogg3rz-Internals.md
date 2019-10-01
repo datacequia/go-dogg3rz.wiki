@@ -15,13 +15,13 @@ Dogg3rz primitives are the building blocks of a Dogg3rz repository
 A Dogg3rz object is the common structural representation of all other dogg3rz object primitives as they are written to or read from IPFS as an IPLD object. 
 
 ### Attributes
-* **type**(string) - uniquely represents the primitive object type among all primitive object types used by Dogg3rz. Must start with the qualifier prefix **dogg3rz.**
+* **kind**(string) - uniquely represents the primitive object type among all primitive object types used by Dogg3rz. Must start with the qualifier prefix **dogg3rz.**
 * **metadata** (object) - contains object and/or user defined attributes where attribute values are limited to strings (In the future may support lists of strings)
 * **data** (object) - contains object specific attributes which may be assigned other objects, lists, or simple types (string, number)
 * **parents** (list) - contains list of IPFS multi-hashes which point to previous Dogg3rz (IPLD) object revisions from which this object was derived. A Dogg3rz object typically has one parent but may have multiple parents in cases where a merge occurs between two or more branches and/or repositories.
 
 ## Commits
-* **type**(string) - always assigned value **dogg3rz.commit**
+* **kind**(string) - always assigned value **dogg3rz.commit**
 * **metadata**(object)
   * **email.address** - the email address of the creator of the commit. This is retrieved from the Dogg3rz node configuration where the commit was performed
   * **repository.name** - the name of the repository
@@ -34,7 +34,7 @@ A Dogg3rz object is the common structural representation of all other dogg3rz ob
 dgrz://_commit-ipfs-multihash_/
 
 ## Schemas
-* **type**(string) - always assigned value **dogg3rz.schema**
+* **kind**(string) - always assigned value **dogg3rz.schema**
 * **metadata**(object)
   * **name** - name of the schema
 * **data** (object)
@@ -46,7 +46,7 @@ dgrz://_commit-ipfs-multihash_/schemas/_schema name_
 
 
 ## Schema Instance
-* **type**(string) - always assigned value **dogg3rz.schema-instance**
+* **kind**(string) - always assigned value **dogg3rz.schema-instance**
 * **metadata**(object)
   * **name** - unique name of schema instance for this schema type
   * **schema** - IPFS multi-hash that points to the Schema object that this instance conforms to
@@ -58,7 +58,7 @@ dgrz://_commit-ipfs-multihash_/schema-instances/_schema name_/_schema-instance n
 
 
 ## Relationships ([Triples](https://en.wikipedia.org/wiki/Semantic_triple))
-* **type**(string) - always assigned value **dogg3rz.relationship**
+* **kind**(string) - always assigned value **dogg3rz.relationship**
 * **metadata**(object)
   * **subject** (string) - An IPFS multi-hash that points to the subject of the relationship 
   * **predicate** (string) - An string that describes the relationship between subject/object (i.e Joey(subject)->has a(predicate)->dog(object)
@@ -72,7 +72,7 @@ dgrz://_commit-ipfs-multihash_/relationships/_subject-multihash_/<predicate>/_ob
 
 represents a collection of (related) http endpoints (think micro-service) that consume and produce objects defined by schemas defined in the same repository
 
-* **type**(string) - always assigned value **dogg3rz.service**
+* **kind**(string) - always assigned value **dogg3rz.service**
 * **metadata**(object)
   * **name** - unique name of service 
 * **data** (object) -  TBD. A swagger doc ? 
