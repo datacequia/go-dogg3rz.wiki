@@ -122,7 +122,7 @@ File whose contents store the latest commit represents by an IPFS multi-hash for
 
 ## _DOGG3RZ_ROOT_/data/repositories/_REPO_NAME_/branches/_BRANCH_NAME_/pull-requests/
 
-Base directory for persisting state of all pull requests 
+Base directory for persisting state of all pull requests   
 
 ## _DOGG3RZ_ROOT_/data/repositories/_REPO_NAME_/branches/_BRANCH_NAME_/pull-requests/_IPFS_MULTIHASH_/
 
