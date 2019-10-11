@@ -116,6 +116,11 @@ ref: refs/heads/<branch name>
 
 Note, all repositories upon creation will have a default branch called *master*.
 
+## _DOGG3RZ_ROOT_/data/repositories/_REPO_NAME_/index
+
+File that contains index of staged changes to the repository
+
+
 ## _DOGG3RZ_ROOT_/data/repositories/_REPO_NAME_/refs/heads/
 
 Directory that contains files whose name reflects a repository branch name and whose content represents the 'head' multi-hash link for that repository/branch.
